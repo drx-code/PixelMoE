@@ -4,7 +4,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2610.18857-b31b1b.svg)](https://arxiv.org/abs/2610.18857)&nbsp;
 [![Code](https://img.shields.io/badge/Code-PixelMoE-green)](https://github.com/KlingAIResearch/PixelMoE)&nbsp;
-[![Hugging Face](https://img.shields.io/badge/HuggingFace-PixelMoE-yellow)](https://huggingface.co/KlingTeam/PixelMoE)&nbsp;
+[![Hugging Face](https://img.shields.io/badge/HuggingFace-PixelMoE-yellow)](https://huggingface.co/UmiSonoda16/PixelMoE)&nbsp;
 
 </div>
 
@@ -87,7 +87,7 @@ The scripts default to one node with 8 GPUs. Set `GPUS`, `NNODES`, `NODE_RANK`, 
 
 ## ⛅  Evaluation
 
-We provide pretrained checkpoints on [Hugging Face](https://huggingface.co/KlingTeam/PixelMoE).
+We provide pretrained checkpoints on [Hugging Face](https://huggingface.co/UmiSonoda16/PixelMoE).
 
 Use the following checkpoint filenames under `checkpoints/`:
 
