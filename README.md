@@ -3,7 +3,7 @@
 <div align="center">
 
 [![arXiv](https://img.shields.io/badge/arXiv-2610.18857-b31b1b.svg)](https://arxiv.org/abs/2610.18857)&nbsp;
-[![Code](https://img.shields.io/badge/Code-PixelMoE-green)](https://github.com/KlingAIResearch/PixelMoE)&nbsp;
+[![Code](https://img.shields.io/badge/Code-PixelMoE-green)](https://github.com/drx-code/PixelMoE)&nbsp;
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-PixelMoE-yellow)](https://huggingface.co/UmiSonoda16/PixelMoE)&nbsp;
 
 </div>
@@ -27,7 +27,7 @@ Each image token activates 4 of 32 routed experts, alongside a shared expert, wi
 Clone the repository:
 
 ```bash
-git clone https://github.com/KlingAIResearch/PixelMoE.git
+git clone https://github.com/drx-code/PixelMoE.git
 cd PixelMoE
 ```
 
